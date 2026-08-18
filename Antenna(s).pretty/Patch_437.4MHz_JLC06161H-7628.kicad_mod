@@ -1,0 +1,77 @@
+(footprint "Patch_437.4MHz_JLC06161H-7628"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "ANT**"
+		(at 0 -92.5 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "12c2e741-e426-48f4-a813-472c86f4c10f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "Patch_437.4MHz_JLC06161H-7628"
+		(at 0 84.5 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "ef600968-bf60-475e-8580-170c79ba5c82")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "499229e5-1d5e-4e68-bb3a-693f8ed89455")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "530aa503-d437-4ef0-a0c7-e22701ba11f5")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_text user "${REFERENCE}"
+		(at 0 86 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "e23f9f84-079a-4524-8e08-a25d7216df3a")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at 0 -7)
+		(size 208.70392 163.48107)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "14dff516-6460-4db3-9603-6306a4acab20")
+	)
+	(embedded_fonts no)
+)
