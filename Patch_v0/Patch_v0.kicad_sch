@@ -546,7 +546,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Antenna(s):Patch_437.4MHz_JLC06161H-7628"
 			(at 153.67 97.79 0)
 			(hide yes)
 			(show_name no)
