@@ -435,7 +435,8 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_Coaxial")
-		(at 133.35 97.79 90)
+		(at 133.35 97.79 0)
+		(mirror y)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -444,9 +445,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "3ba02c72-3b68-49ef-9a84-cff1182032d4")
+		(uuid "0168f46d-b7b8-455a-8680-984b56ecf293")
 		(property "Reference" "J1"
-			(at 133.6432 91.44 90)
+			(at 133.6674 91.44 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -456,7 +457,7 @@
 			)
 		)
 		(property "Value" "Conn_Coaxial"
-			(at 133.6432 93.98 90)
+			(at 133.6674 93.98 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -465,7 +466,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Antenna(s):TE_CONSMB001-SMD-G"
 			(at 133.35 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -498,11 +499,11 @@
 				)
 			)
 		)
-		(pin "2"
-			(uuid "80f42a5b-03f6-42a9-9bac-a9901ad6abcf")
-		)
 		(pin "1"
-			(uuid "f3c32e2c-0b1f-48b5-8dfb-66f44ac56167")
+			(uuid "1f64e08e-3a04-4809-9991-42bc24e62bae")
+		)
+		(pin "2"
+			(uuid "0f96b8be-d8f2-40ec-afb3-d3aeb31a2486")
 		)
 		(instances
 			(project "Patch_v0"
