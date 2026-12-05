@@ -1781,6 +1781,18 @@
 		)
 		(uuid "97a1b415-454e-427a-8b49-1b82139ee6b2")
 	)
+	(text "RF_OUT"
+		(exclude_from_sim no)
+		(at 301.498 126.746 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+			)
+		)
+		(uuid "9fe881fc-cb9b-4197-bea0-8d6c1f3e50e5")
+	)
 	(text "Note: closest value is 3.6 pF\n"
 		(exclude_from_sim no)
 		(at 264.922 135.89 0)
@@ -1792,6 +1804,18 @@
 			)
 		)
 		(uuid "bc997571-d58a-41a4-a8f7-d3b9e3247d4a")
+	)
+	(text "RF_IN"
+		(exclude_from_sim no)
+		(at 125.73 133.35 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+			)
+		)
+		(uuid "c2c6a33f-267c-4486-807d-f14be43b7a8c")
 	)
 	(text "MMBT3906LT1G"
 		(exclude_from_sim no)
